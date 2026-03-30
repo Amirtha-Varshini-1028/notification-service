@@ -31,7 +31,10 @@ public class RecipientController {
         Recipient created = recipientService.createRecipient(dto);
         return ResponseEntity.status(HttpStatus.CREATED).body(created);
     }
-
+@GetMapping("/test")
+public String test() {
+    return "API is working 🚀";
+}
     // ============================================
     // READ (GET)
     // ============================================
